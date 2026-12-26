@@ -1,7 +1,7 @@
-<a href="https://shibuisystem.com"><picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shibui-System/.github/main/profile/assets/capa-escura.svg">
   <img src="https://raw.githubusercontent.com/Shibui-System/.github/main/profile/assets/capa-clara.svg" width="100%" alt="Shibui System: tecnologia sob medida para empresas que não podem parar">
-</picture></a>
+</picture>
 
 A Shibui System cria os próprios sistemas e desenvolve software para outras empresas. Simples para quem usa, bem feito por dentro.
 
