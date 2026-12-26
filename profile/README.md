@@ -11,7 +11,10 @@ A Shibui System cria os próprios sistemas e desenvolve software para outras emp
 
 Projetos, tarefas, prazos, relatórios e documentação da empresa num só lugar. Em português e já em produção.
 
-<a href="https://shibuisystem.com/shibuiflow/"><img src="https://raw.githubusercontent.com/Shibui-System/.github/main/profile/assets/shibuiflow.webp" width="100%" alt="Quadro de uma sprint no ShibuiFlow"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shibui-System/.github/main/profile/assets/shibuiflow-escuro.webp">
+  <img src="https://raw.githubusercontent.com/Shibui-System/.github/main/profile/assets/shibuiflow-claro.webp" width="100%" alt="Linha do tempo de um projeto no ShibuiFlow, com épicos, progresso e sprints">
+</picture>
 
 <sub>Tela real do ShibuiFlow, com uma empresa fictícia.</sub>
 
